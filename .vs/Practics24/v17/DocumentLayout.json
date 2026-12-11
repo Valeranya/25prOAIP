@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:40:22.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:40:10.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployerWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EmployerWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml.cs",
+              "RelativeToolTip": "EmployerWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:39:51.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployerWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml",
+              "RelativeDocumentMoniker": "EmployerWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml",
+              "RelativeToolTip": "EmployerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:39:41.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\ClientWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClientWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\ClientWindow.xaml.cs",
+              "RelativeToolTip": "ClientWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:39:27.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "ClientWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\ClientWindow.xaml",
+              "RelativeToolTip": "ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:39:02.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddBooksWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\AddBooksWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\AddBooksWindow.xaml.cs",
+              "RelativeToolTip": "AddBooksWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:38:44.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddBooksWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\AddBooksWindow.xaml",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\AddBooksWindow.xaml",
+              "RelativeToolTip": "AddBooksWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:38:32.93Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

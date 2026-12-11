@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|e:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\practics24\\classes\\bookslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\bookslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|e:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\practics24\\addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|e:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\practics24\\addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.5Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Client.cs",
+              "RelativeDocumentMoniker": "classes\\Client.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Client.cs",
+              "RelativeToolTip": "classes\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.543Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\User.cs",
+              "RelativeDocumentMoniker": "classes\\User.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\User.cs",
+              "RelativeToolTip": "classes\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.543Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "ClientWindow.xaml",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\ClientWindow.xaml",
+              "RelativeToolTip": "ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T14:09:48.545Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployerWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\EmployerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EmployerWindow.xaml.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\EmployerWindow.xaml.cs",
+              "RelativeToolTip": "EmployerWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.759Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\ClientWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClientWindow.xaml.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\ClientWindow.xaml.cs",
+              "RelativeToolTip": "ClientWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAqwBoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.648Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksList.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\BooksList.cs",
+              "RelativeDocumentMoniker": "classes\\BooksList.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\BooksList.cs",
+              "RelativeToolTip": "classes\\BooksList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T07:27:14.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddBooksWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\AddBooksWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\AddBooksWindow.xaml.cs",
+              "RelativeToolTip": "AddBooksWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T07:24:13.568Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddBooksWindow.xaml",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\AddBooksWindow.xaml",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\AddBooksWindow.xaml",
+              "RelativeToolTip": "AddBooksWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-10T07:24:09.389Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployerWindow.xaml",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\EmployerWindow.xaml",
+              "RelativeDocumentMoniker": "EmployerWindow.xaml",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\EmployerWindow.xaml",
+              "RelativeToolTip": "EmployerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:19:58.855Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:17:20.356Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Book.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Book.cs",
+              "RelativeDocumentMoniker": "classes\\Book.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Book.cs",
+              "RelativeToolTip": "classes\\Book.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.759Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Employer.cs",
+              "RelativeDocumentMoniker": "classes\\Employer.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\Employer.cs",
+              "RelativeToolTip": "classes\\Employer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:48.76Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "departament.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\departament.cs",
+              "RelativeDocumentMoniker": "classes\\departament.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0438\\Practics24\\classes\\departament.cs",
+              "RelativeToolTip": "classes\\departament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALLSURBVDhP7ZNdSFNhGMf/73vO2ea209zmNPEiQzhbUlGwJKJ54\u002BiD8CLwKlIhIW/DSXkjOLoyiEUQRHdGJIFdaCYNvSjvHOeitmU5rSzMPHOrs7bUfbzndHVEA6\u002Biu35XDzz/58cD7/sA//lbOKNIKkl725U2t3BSEIWAIDrOOsRDFw\u002BJLZ0tpvmx\u002BU0AUFXVaT9vd64dWTOlo\u002Blif3\u002B/J\u002BPP7Ntq3cL61HoJAKghrBQrvaRCZE3Q5ApfkRmYTDkq8\u002BAjRoaBRUy6SWYcixQKhZqiVnyhQZNZhfUaGQIA8S/xwelP05ffKG8kM29Gs6cZNsEGpjOUWGmy\u002B3B3FwOL3I3dPTf7Zbbuc\u002B6zYubN8WP7jwWWvi9Zfmz\u002BSFFKH6WupW5SAIh9i534qH6UNF3DmYNnCkfrjt4\u002BXnc8LLmkcK21dtThcJQ1XUvUi/U5j80DQkiuiq\u002BK\u002B9y\u002BsmgSQUBWCcgHY0t0jHZMXHpySQ9Ph5V8Pv9QVVXXdnMH2Z/ZiVuvbulSRHqWLqTrs7ns156nPbo34h0yMhQAFrOLMHNmOKucMVEUu6qrq7/vFOm6TvP5fG3mV8ayUdoAAMv9ufu1SkHhiqwIHbq9\u002BXaza1vIUx485SFQYadnG\u002BMB7szdCYy9G0NZK58eeT0S7RzvrJFXZTCdXWUci8AQNogN2KxsIp6O/\u002BkCANhsthx03GiX2uOtB1rBES7R5G66PnBqIOd1e0FAJjWm3QMAHgCCB4N4u/4Wi9lFKfQ8NBRsDMJusSOzkYGSV1KU0scAprNqtiahJLwc5VLR7uhERs14pj5MiRzhXi70LcRgfJu55bnB6FL0cjKdlFxWF3xuH6yCFWWtjCIrTvYF\u002Btr/WHpPiFHMLMyEltXl0Pj7cazkV8BRDk3OJjTua5wZvjDctXtsb7YvxaJZHqAMPykTP3T4GWN\u002BohN/iStd2z3yn3/Nb0PjNWfDy7QfAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-12-08T14:09:48.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
