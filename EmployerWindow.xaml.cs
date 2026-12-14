@@ -24,12 +24,13 @@ namespace Practics24
         public EmployerWindow()
         {
             InitializeComponent();
+            BooksList.File.Load();
             EmployerBook.ItemsSource = BooksList.ListBooks;
         }
 
         public void renderBook()
         {
-            
+
         }
         private void AddBook_Click(object sender, RoutedEventArgs e)
         {
@@ -39,6 +40,29 @@ namespace Practics24
         private void Onload_Click(object sender, RoutedEventArgs e)
         {
             renderBook();
+        }
+
+
+        private void EmployerBook_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
+        }
+
+        private void RedactBook_Click(object sender, RoutedEventArgs e)
+        {
+            var item = EmployerBook.SelectedItem as Book;
+            if (item != null)
+            {
+                BooksList.ListBooks.Remove(item);
+
+                new AddBooksWindow().Show();
+            }
+        }
+
+        private void SafeChanges_Click(object sender, RoutedEventArgs e)
+        {
+            BooksList.File.Save();
+            MessageBox.Show("Изменения сохранены");
         }
     }
 }

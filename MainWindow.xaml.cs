@@ -24,42 +24,57 @@ namespace Practics24
         public MainWindow()
         {
             InitializeComponent();
+            User.File.Load();
 
-            departament d = new departament();
-            Book b = new Book("2", "e", "de", "de");
-            List<User> users = new List<User>();
-            users.Add(new Employer());
-            users.Add(new Client());
+            if (!User.ListUsers.Any(u => u.Login == "сотрудник"))
+            {
+                User.ListUsers.Add(new Employee("сотрудник", "123"));
+                User.File.Save();
+            }
         }
+
 
 
         private void LoginBtn_Click(object sender, RoutedEventArgs e)
         {
-            string Name = InputName.Text;
-            string Passw = InputPasw.Text;
+            string name = InputName.Text.Trim();
+            string passw = InputPasw.Text.Trim();
 
-            switch (Passw) {
-                case "123":
-                    if (Name == "сотрудник") {
-                        new EmployerWindow().Show();
-                    }
-                    else
-                    {
-                        InputPasw.Text = "Неверный пароль(123)";
-                    }
-                    break;
-                case "456":
-                    if(Name == "пользователь")
-                    {
-                        new ClientWindow().Show();
-                    }
-                    else
-                    {
-                        InputPasw.Text = "Неверный пароль(456)";
+            User.File.Load();
 
-                    }
-                    break;
+            var user = User.ListUsers.FirstOrDefault(u =>
+                u.Login == name && u.Password == passw);
+            if (name == "сотрудник" && passw == "123")
+            {
+                new EmployerWindow().Show();
+                return;
             }
+
+
+            if (user != null)
+            {
+                User.CurrentUser = user;
+                user.login();
+            }
+            else
+            {
+                MessageBox.Show("Неверный логин или пароль");
+            }
+        }
+        private void SignUpBtn_Click(object sender, RoutedEventArgs e)
+        {
+            string login = InputName.Text.Trim();
+            string password = InputPasw.Text.Trim();
+
+            if (string.IsNullOrEmpty(login) || string.IsNullOrEmpty(password))
+            {
+                MessageBox.Show("Заполните логин и пароль");
+                return;
+            }
+
+            User.ListUsers.Add(new Client(login, password));
+            User.File.Save();
+            MessageBox.Show("Аккаунт создан");
         }
     }
 }

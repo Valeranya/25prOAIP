@@ -24,6 +24,7 @@ namespace Practics24
         {
 
             InitializeComponent();
+            BooksList.File.Load();
             TextBlock Namelabel = new TextBlock();
             Namelabel.Text = "Перечень книг:";
             Namelabel.FontSize = 16;
@@ -64,6 +65,11 @@ namespace Practics24
         private void Onload_Click(object sender, RoutedEventArgs e)
         {
             renderBook();
+        }
+
+        private void RedactPassw_Click(object sender, RoutedEventArgs e)
+        {
+            new RedactPassword().Show();
         }
     }
 }

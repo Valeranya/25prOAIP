@@ -1,18 +1,82 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\",
+  "WorkspaceRootPath": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\desktop\\26oaip\\classes\\fileusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\fileusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\employer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\filework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\filework.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\desktop\\26oaip\\employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\downloads\\practics25\\practics25\\employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:employerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\desktop\\26oaip\\redactpassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:redactpassword.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|d:\\users\\okhotnikova.va3749\\desktop\\26oaip\\redactpassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:redactpassword.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\departament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:addbookswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2CADE0F-A36C-431F-82DC-2AEFC05EC559}|Practics24.csproj|solutionrelative:classes\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,44 +86,251 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T11:28:31.397Z",
+              "DocumentIndex": 1,
+              "Title": "FileUsers.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\FileUsers.cs",
+              "RelativeDocumentMoniker": "classes\\FileUsers.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\FileUsers.cs*",
+              "RelativeToolTip": "classes\\FileUsers.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:12:47.594Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EmployerWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml.cs",
-              "RelativeDocumentMoniker": "EmployerWindow.xaml.cs",
-              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml.cs",
-              "RelativeToolTip": "EmployerWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\User.cs",
+              "RelativeDocumentMoniker": "classes\\User.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\User.cs",
+              "RelativeToolTip": "classes\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T11:28:13.224Z",
+              "WhenOpened": "2026-12-12T07:18:04.38Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\ClientWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClientWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\ClientWindow.xaml.cs",
+              "RelativeToolTip": "ClientWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:39:27.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:40:10.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "ClientWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\ClientWindow.xaml",
+              "RelativeToolTip": "ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:39:02.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "MainWindow.xaml.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:40:22.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileWork.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\FileWork.cs",
+              "RelativeDocumentMoniker": "classes\\FileWork.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\FileWork.cs",
+              "RelativeToolTip": "classes\\FileWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:52:02.946Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Employer.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Employer.cs",
+              "RelativeDocumentMoniker": "classes\\Employer.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Employer.cs",
+              "RelativeToolTip": "classes\\Employer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:18:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployerWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\EmployerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EmployerWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\EmployerWindow.xaml.cs",
+              "RelativeToolTip": "EmployerWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:39:51.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "EmployerWindow.xaml",
-              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\EmployerWindow.xaml",
               "RelativeDocumentMoniker": "EmployerWindow.xaml",
-              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Downloads\\Practics25\\Practics25\\EmployerWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\EmployerWindow.xaml",
               "RelativeToolTip": "EmployerWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T11:27:40.243Z",
+              "WhenOpened": "2026-12-11T11:39:41.462Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RedactPassword.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\RedactPassword.xaml",
+              "RelativeDocumentMoniker": "RedactPassword.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\RedactPassword.xaml",
+              "RelativeToolTip": "RedactPassword.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T11:53:07.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RedactPassword.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\RedactPassword.xaml.cs",
+              "RelativeDocumentMoniker": "RedactPassword.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\RedactPassword.xaml.cs",
+              "RelativeToolTip": "RedactPassword.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T11:56:37.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-12T08:14:31.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Client.cs",
+              "RelativeDocumentMoniker": "classes\\Client.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Client.cs",
+              "RelativeToolTip": "classes\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:17:54.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddBooksWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\AddBooksWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\AddBooksWindow.xaml.cs",
+              "RelativeToolTip": "AddBooksWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:38:44.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T08:14:43.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddBooksWindow.xaml",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\AddBooksWindow.xaml",
+              "RelativeDocumentMoniker": "AddBooksWindow.xaml",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\AddBooksWindow.xaml",
+              "RelativeToolTip": "AddBooksWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-11T11:38:32.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "departament.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\departament.cs",
+              "RelativeDocumentMoniker": "classes\\departament.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\departament.cs",
+              "RelativeToolTip": "classes\\departament.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:17:55.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Book.cs",
+              "RelativeDocumentMoniker": "classes\\Book.cs",
+              "ToolTip": "D:\\Users\\okhotnikova.va3749\\Desktop\\26oaip\\classes\\Book.cs",
+              "RelativeToolTip": "classes\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:17:50.385Z"
             }
           ]
         }

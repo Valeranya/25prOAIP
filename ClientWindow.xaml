@@ -29,6 +29,16 @@
                 Margin="5,5,5,5"
                         Background="#1B2A3D"
                         Foreground="#fffaeb"></Button>
+
+                <Button x:Name="RedactPassw"
+                Click="RedactPassw_Click"
+                Height="30"
+                Width="112"
+                Content="изменить пароль"
+                HorizontalAlignment="Right"
+                Margin="0,283,20,53"
+                        Background="#1B2A3D"
+                        Foreground="#fffaeb" Grid.Row="1"></Button>
             </Grid>
         </Border>
     </Border>

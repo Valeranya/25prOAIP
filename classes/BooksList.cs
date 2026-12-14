@@ -13,5 +13,6 @@ namespace Practics24.classes
     {
         
         public static ObservableCollection<Book> ListBooks = new ObservableCollection<Book>();
+        public static FileWork File = new FileWork("books.txt");
     }
 }

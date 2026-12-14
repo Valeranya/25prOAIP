@@ -28,6 +28,7 @@ namespace Practics24
 
         private void AddBookInWindow_Click(object sender, RoutedEventArgs e)
         {
+            MessageBox.Show("книга добавлена");
             string InputTittle = InputNewBookTittle.Text;
             string InputDescr = InputNewBookDescr.Text;
             string InputAuthor = InputNewBookAuthor.Text;

@@ -1,13 +1,16 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.Windows;
 
 namespace Practics24.classes
 {
-    internal class Client:User
+    internal class Client : User
     {
+        public Client(string login, string password)
+        {
+            Login = login;
+            Password = password;
+        }
+
         public override void login()
         {
             new ClientWindow().Show();

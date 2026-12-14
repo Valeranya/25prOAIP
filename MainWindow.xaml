@@ -40,6 +40,18 @@
                 HorizontalAlignment="Center"
                 Margin="0,15,0,10"
                 Click="LoginBtn_Click"/>
+            <Button
+                Foreground="#EDE3C8"
+                FontSize="16"
+                Background = "#1B2A3D"  
+                x:Name="SignUpBtn"
+                Content="Зарегестрироваться"
+                Height="40"
+                Width="160"
+                VerticalAlignment="Bottom"
+                HorizontalAlignment="Center"
+                Margin="0,5,0,10"
+                Click="SignUpBtn_Click"/>
         </StackPanel>
 
     </Grid>

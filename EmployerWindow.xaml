@@ -20,22 +20,28 @@
             Grid.Row="1" 
             Margin="10,40,10,10"  
             AutoGenerateColumns="False" 
-            CanUserAddRows="False"
-            IsReadOnly="True">
+            CanUserAddRows="False" SelectionChanged="EmployerBook_SelectionChanged">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Название" Binding="{Binding Tittle}" Width="150"/>
-                <DataGridTextColumn Header="Автор" Binding="{Binding Author}" Width="100"/>
+                <DataGridTextColumn Header="Автор" Binding="{Binding Author}" Width="*"/>
                 <DataGridTextColumn Header="Описание" Binding="{Binding Description}" Width="*"/>
                 <DataGridTextColumn Header="Обложка" Binding="{Binding Cover}" Width="100"/>
+                <DataGridTemplateColumn Header="Действие" Width="*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button  x:Name="RedactBook" Content="Редактировать" Click="RedactBook_Click"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
             </DataGrid.Columns>
-           </DataGrid>
+        </DataGrid>
         <Button x:Name="Onload"
                 Click="Onload_Click"
                 Height="30"
                 Width="78"
                 Content="обновить"
-                HorizontalAlignment="Center"
-                Margin="5,5,5,5"
+                HorizontalAlignment="Left"
+                Margin="458,8,0,2"
                 Background="#5C1F2E"
                 Foreground="#fffaeb"></Button>
         <Button
@@ -43,11 +49,22 @@
             Height="30"
             Width="100"
             HorizontalAlignment="Right"
-            Margin="0,5,5,0"
+            Margin="0,8,0,2"
             Background="#1B2A3D"
             Foreground="White"
             Content="Добавить книгу"
             FontSize="12"
             Click="AddBook_Click"/>
+        <Button
+            x:Name="SafeChanges"
+            Height="30"
+            Width="130"
+            HorizontalAlignment="Right"
+            Margin="0,8,115,2"
+            Background="#1B2A3D"
+            Foreground="White"
+            Content="Сохранить изменения"
+            FontSize="12"
+            Click="SafeChanges_Click"/>
     </Grid>
 </Window>
